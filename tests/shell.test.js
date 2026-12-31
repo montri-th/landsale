@@ -2692,9 +2692,17 @@ test('zones: the address says whether a neighbourhood is open, and the page is t
   if (ZONED.includes(dataset) && /state\.autoFocus/.test(app)) { assert.match(app, /state\.autoFocus && !zoneOpen\(\)/); assert.match(app, /watchZone\(/); }
 });
 
+test('market: a row of people and places near a point says its level in the short form, so its words keep their column', () => {
+  const code = readFileSync(new URL('../js/shell/market.js', import.meta.url), 'utf8'), rows = code.slice(code.indexOf('function aroundBlock(m) {'), code.indexOf('function insideBlock(m) {'));
+  assert.equal((rows.match(/level5\((?:x\.p|live\.p|live\.perP), standing\(/g) || []).length, 3, 'residents, residents for each place, and every other row');
+  assert.equal((rows.match(/among\(m, /g) || []).length, 1, 'what a level is compared with is said once, under the headline');
+});
+
 test('zones: an open neighbourhood is a link of its own, lies over the view while the place stays, and names the tab', () => {
   assert.deepEqual([...BESIDE_KEYS], ['z']); assert.equal(serialize(new URLSearchParams('z=Zw4rqpjec&at=BKK&d=bank')), 'd=bank&at=BKK&z=Zw4rqpjec');
   assert.deepEqual(subjectOf('bank', '?at=BKK&z=Zw4rqpjec'), {kind: 'district', id: 'Zw4rqpjec', rest: []}); assert.equal(permalink('bank', '?z=Zw4rqpjec', {name: 'Yaowarat'}), `${LINK_SITE}/district/bank/Zw4rqpjec/yaowarat`);
+  // a place of shops outside the registry of neighbourhoods, and a part of a wide one (Commercial District)
+  assert.deepEqual(subjectOf('commercialdistrict', '?z=Aw4rw0uj7'), {kind: 'district', id: 'Aw4rw0uj7', rest: []}); assert.equal(permalink('commercialdistrict', '?z=Aw4rw0uj7', {name: 'Ekkamai'}), `${LINK_SITE}/district/Aw4rw0uj7/ekkamai`);
   assert.equal(toQuery('/district/bank/Zw4rqpjec/yaowarat', ['bank', 'commercialdistrict']).query, 'z=Zw4rqpjec'); assert.equal(toQuery('/district/CMN-TH-0001', ['commercialdistrict']).query, 'f.neighborhood=CMN-TH-0001');
   const win = fakeWindow('?d=hotel&at=BKK&z=Zw4rqpjec').win;
   const nav = createNavigator(codec(), {win}), first = nav.read();
