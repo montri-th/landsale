@@ -42,7 +42,7 @@ const GROUP_FILTER = Object.freeze({shoppingcenter: 'f.operator', hotel: 'f.chai
 const LOOKS = new Set(['d', 'lang', 'v3d', 'cam', 'camx', 'view', 'focus', 'lean', 'retry']);
 
 /** The id of a neighbourhood of one kind of business: Z and the place in eight letters. */
-const ZONE = /^Z[0-9a-z]{8}$/;
+const ZONE = /^[ZA][0-9a-z]{8}$/;      // Z… a neighbourhood of one kind of business, A… a place of shops outside the registry of neighbourhoods (Commercial District)
 const main = demo => MAIN_ITEM[demo] || 'store';
 /** An id in a path: letters of every script are escaped, “:” and “,” stay as they are. */
 const seg = text => encodeURIComponent(text).replace(/%3A/gi, ':').replace(/%2C/gi, ',');
