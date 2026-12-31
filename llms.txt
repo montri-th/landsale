@@ -1,0 +1,20 @@
+# CityMETER · Land for Sale
+
+> What land listings ask per square wah (4 sq m), district by district in Thailand: median 8,357 THB, half between 2,713 and 21,368, from 5,245 listings in 76 provinces (read 30 Dec 2026; listed 3 Jan 2023 to 28 Dec 2026). Asking prices, not market prices, transactions or valuations. A public demo, not production.
+
+What one figure means:
+- listing (ประกาศ) = one plot offered for sale on a public listing site, with the price, the size and the map point its seller gave, on the day it was listed — never a vacant plot, a title deed or a transaction.
+- asking price per square wah = ask_thb ÷ area_sqwah: the price an offer asks, baht a square wah (4 sq m) — not a sale price and not a valuation.
+- median of an area = the middle asking price per square wah of its listings, from ONE listing up; always read it with its n. 4 listings outside the plausible range are shown and in no median.
+- plot size = five bands, because small plots ask far more per square wah than large ones: up to 100 sq wah 20,000 (768); 100–400 sq wah 12,500 (1,353); 1–5 rai 7,410 (1,377); 5–25 rai 3,000 (1,303); over 25 rai 3,000 (444). Compare areas within one band.
+- size for size = every listing's price against the median of its own band in the wider area; the middle of those ratios with a 90 % range; “cannot be told apart” when the range includes no difference.
+- change = offers listed in the second half of 2026 against the second half of 2025, same district and similar size: −6% (likely range −10 to −2%, 23,552 listings). Older offers are those still showing: not a price history.
+- point = the seller's own map point, checked only to lie in the named district (391 are approximate). The dashed circle has the area of the plot; it is not its shape or boundary.
+- road and station = straight-line distance from that point (OpenStreetMap; CityMETER · Transit): not frontage, not access.
+- rights = Only offers from sites whose terms were read and hold no ban on using listing data are shown; no site has given written permission. Every offer names its site and leads back to the source. Offers from sites that require permission first, or forbid collecting, are not used at all: the page only links to those sites.
+
+Do not infer demand, vacancy, the number of plots for sale, market prices or property values. No contact data, names, addresses, photographs or listing text are published.
+
+- Page: https://montri-th.github.io/landsale/ (English: ?lang=en; one district: ?at=<province code>/D/<district code>; one listing: ?e=listing:<id>)
+- Method: DATA_METHOD.md · Product statement: PRODUCT_STATEMENT.md
+- Data: data/listings.json (meta, sites, bands, ages, pins, roads, stations, fields, rows), data/history.json, data/official.json, data/checklist.json

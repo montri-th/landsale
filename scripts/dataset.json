@@ -1,0 +1,310 @@
+{
+ "dataset": "CityMETER Land for Sale",
+ "datasetTh": "ที่ดินประกาศขาย",
+ "registryId": "research.TH.land_for_sale",
+ "group": "Land",
+ "offer": "sale",
+ "masterTitle": "Land for Sale Thailand",
+ "idPrefix": "LFS-",
+ "tab": "LAND",
+ "tabsRead": [
+  "22_DEMO_POINTS",
+  "25_ADDITIONAL_POINTS",
+  "21_SOURCE_RIGHTS"
+ ],
+ "sites": [
+  {
+   "id": "T108",
+   "name": "Teedin108",
+   "url": "https://www.teedin108.com/",
+   "link": "https://www.teedin108.com/land/view/{n}/"
+  },
+  {
+   "id": "THT",
+   "name": "Thaihometown",
+   "url": "https://www.thaihometown.com/",
+   "link": "https://www.thaihometown.com/land/{n}"
+  },
+  {
+   "id": "URB",
+   "name": "Urban",
+   "url": "https://www.urban.in.th/",
+   "link": "https://www.urban.in.th/content/property-{n}.html"
+  },
+  {
+   "id": "PRT",
+   "name": "ประกาศที่ดิน",
+   "nameEn": "Prakard Teedin",
+   "url": "https://prakardteedin.com/",
+   "link": ""
+  },
+  {
+   "id": "CMP",
+   "name": "CMPrice",
+   "url": "https://www.cmprice.com/",
+   "link": "https://www.cmprice.com/market/category_detail.php?cate_id={n}"
+  },
+  {
+   "id": "10P",
+   "name": "10Property",
+   "url": "https://www.10property.com/",
+   "link": ""
+  },
+  {
+   "id": "B4U",
+   "name": "B4U",
+   "url": "",
+   "link": ""
+  }
+ ],
+ "left": {
+  "OOP": {
+   "name": "OnlineOops",
+   "nameEn": "OnlineOops",
+   "why": "robots.txt ของเว็บขอให้โปรแกรมทั่วไปไม่เข้า",
+   "whyEn": "the site's robots.txt asks general programs to stay out"
+  },
+  "expired": {
+   "name": "ประกาศหมดอายุ",
+   "nameEn": "Expired listings",
+   "why": "หน้าประกาศบอกว่าหมดอายุแล้ว",
+   "whyEn": "the page says the offer has expired"
+  },
+  "removed": {
+   "name": "ประกาศถูกลบ",
+   "nameEn": "Removed listings",
+   "why": "หน้าประกาศบอกว่าไม่พบรายการ",
+   "whyEn": "the page says there is no such offer"
+  },
+  "changed": {
+   "name": "ราคาเปลี่ยนแล้ว",
+   "nameEn": "Listings with another price",
+   "why": "หน้าประกาศขอราคาอื่นจากที่ทะเบียนเก็บ",
+   "whyEn": "the page asks another price than the register holds"
+  },
+  "building": {
+   "name": "ขายบ้าน ไม่ใช่ที่ดิน",
+   "nameEn": "Houses, not land",
+   "why": "ที่อยู่ของหน้าบอกว่าเป็นบ้านเดี่ยว",
+   "whyEn": "the address of the page says it is a house"
+  }
+ },
+ "pins": {
+  "seller_map": {
+   "th": "หมุดบนแผนที่ในประกาศ",
+   "en": "the pin on the map of the offer"
+  },
+  "seller_shortlink": {
+   "th": "ลิงก์แผนที่ที่ผู้ขายให้ไว้",
+   "en": "a map link the seller gave"
+  },
+  "explicit_gps": {
+   "th": "พิกัดที่เขียนในประกาศ",
+   "en": "coordinates written in the offer"
+  },
+  "map_query": {
+   "th": "จุดจากลิงก์ค้นหาแผนที่ในประกาศ",
+   "en": "a point from a map search link in the offer"
+  }
+ },
+ "range": {
+  "area": [
+   10,
+   2000000
+  ],
+  "ask": [
+   100000,
+   2500000000
+  ],
+  "per": [
+   190,
+   1000000
+  ]
+ },
+ "ages": [
+  {
+   "id": "y1",
+   "months": 12,
+   "th": "ลงประกาศไม่เกิน 12 เดือน",
+   "short": "ไม่เกิน 12 เดือน",
+   "en": "Listed within 12 months",
+   "shortEn": "Within 12 months"
+  },
+  {
+   "id": "y2",
+   "months": 24,
+   "th": "ลงประกาศ 1–2 ปีก่อน",
+   "short": "1–2 ปี",
+   "en": "Listed 1–2 years ago",
+   "shortEn": "1–2 years"
+  },
+  {
+   "id": "y3",
+   "months": null,
+   "th": "ลงประกาศเกิน 2 ปี",
+   "short": "เกิน 2 ปี",
+   "en": "Listed over 2 years ago",
+   "shortEn": "Over 2 years"
+  }
+ ],
+ "bands": [
+  {
+   "id": "s1",
+   "max": 100,
+   "th": "ไม่เกิน 100 ตร.ว.",
+   "en": "up to 100 sq wah",
+   "short": "≤100 ว.",
+   "shortEn": "≤100 wah"
+  },
+  {
+   "id": "s2",
+   "max": 400,
+   "th": "100–400 ตร.ว.",
+   "en": "100–400 sq wah",
+   "short": "100–400 ว.",
+   "shortEn": "100–400 wah"
+  },
+  {
+   "id": "s3",
+   "max": 2000,
+   "th": "1–5 ไร่",
+   "en": "1–5 rai",
+   "short": "1–5 ไร่",
+   "shortEn": "1–5 rai"
+  },
+  {
+   "id": "s4",
+   "max": 10000,
+   "th": "5–25 ไร่",
+   "en": "5–25 rai",
+   "short": "5–25 ไร่",
+   "shortEn": "5–25 rai"
+  },
+  {
+   "id": "s5",
+   "max": null,
+   "th": "เกิน 25 ไร่",
+   "en": "over 25 rai",
+   "short": ">25 ไร่",
+   "shortEn": ">25 rai"
+  }
+ ],
+ "roadNear": [
+  50,
+  200,
+  1000
+ ],
+ "priceFewN": 5,
+ "unitRow": "one plot offered for sale on a public listing site, with the price, the size and the map point its seller gave, on the day it was listed — never a vacant plot, a title deed or a transaction",
+ "unitPrice": "ask_thb ÷ area_sqwah: the price an offer asks, baht a square wah (4 sq m) — not a sale price and not a valuation",
+ "showTh": "หน้านี้แสดงทุกแปลงที่ประกาศบอกครบสามอย่าง คือ ราคา ขนาด และจุดบนแผนที่ จากเว็บที่เปิดอ่านเงื่อนไขแล้วไม่พบข้อห้ามใช้ข้อมูล · ประกาศซ้ำของแปลงเดียวกันอยู่ใต้ประกาศหลักและไม่นับซ้ำ · ประกาศที่หน้าต้นทางถูกลบหรือบอกว่าหมดอายุไม่แสดงและไม่นับ",
+ "showEn": "The page shows every plot whose offer gives a price, a size and a map point, from sites whose terms were read and hold no ban on using listing data. A second offer of the same plot stands under the first and is never counted twice. An offer whose page is gone or says it has expired is neither shown nor counted.",
+ "rightsTh": "แสดงเฉพาะประกาศจากเว็บที่เปิดอ่านเงื่อนไขแล้วไม่พบข้อห้ามใช้ข้อมูลประกาศ ยังไม่มีเว็บใดให้อนุญาตเป็นลายลักษณ์อักษร · ทุกประกาศบอกชื่อเว็บและมีทางกลับไปหน้าต้นทาง · เว็บที่กำหนดให้ขออนุญาตก่อนหรือห้ามรวบรวมข้อมูล หน้านี้ไม่ใช้ประกาศของเขาเลย มีแค่ลิงก์ไปเว็บ",
+ "rightsEn": "Only offers from sites whose terms were read and hold no ban on using listing data are shown; no site has given written permission. Every offer names its site and leads back to the source. Offers from sites that require permission first, or forbid collecting, are not used at all: the page only links to those sites.",
+ "pointTh": "จุดบนแผนที่เป็นจุดที่ผู้ขายให้ไว้ ทีมวิจัยตรวจแล้วว่าอยู่ในอำเภอที่ประกาศบอก แต่ไม่ได้ตรวจว่าอยู่บนแปลงจริง · จุดโปร่งคือจุดโดยประมาณจากลิงก์ค้นหาแผนที่ · วงกลมประที่เห็นเมื่อเปิดแปลงมีพื้นที่เท่าขนาดที่ประกาศบอก ไม่ใช่รูปแปลงและไม่ใช่แนวเขต",
+ "pointEn": "The point on the map is the one the seller gave. The research team checked that it lies in the district the offer names, not that it stands on the plot. A hollow mark is an approximate point, from a map search link. The dashed circle round an open plot covers the area the offer states: it is not the plot's shape and not its boundary.",
+ "refer": [
+  {
+   "name": "FazWaz",
+   "host": "fazwaz.co.th",
+   "url": "https://www.fazwaz.co.th/"
+  },
+  {
+   "name": "DotProperty",
+   "host": "dotproperty.co.th",
+   "url": "https://www.dotproperty.co.th/"
+  },
+  {
+   "name": "Hipflat",
+   "host": "hipflat.co.th",
+   "url": "https://www.hipflat.co.th/"
+  },
+  {
+   "name": "PropertyHub",
+   "host": "propertyhub.in.th",
+   "url": "https://propertyhub.in.th/"
+  },
+  {
+   "name": "LivingInsider",
+   "host": "livinginsider.com",
+   "url": "https://www.livinginsider.com/"
+  },
+  {
+   "name": "DDproperty",
+   "host": "ddproperty.com",
+   "url": "https://www.ddproperty.com/"
+  },
+  {
+   "name": "Kaidee",
+   "host": "kaidee.com",
+   "url": "https://www.kaidee.com/"
+  },
+  {
+   "name": "Baania",
+   "host": "baania.com",
+   "url": "https://www.baania.com/"
+  },
+  {
+   "name": "NaYoo",
+   "host": "nayoo.co",
+   "url": "https://nayoo.co/"
+  },
+  {
+   "name": "9teedin",
+   "host": "9teedin.com",
+   "url": "https://www.9teedin.com/"
+  },
+  {
+   "name": "ตลาดนัดบ้านมือสอง",
+   "host": "taladnudbaan.com",
+   "url": "https://www.taladnudbaan.com/",
+   "nameEn": "Taladnudbaan"
+  },
+  {
+   "name": "Home.co.th",
+   "host": "home.co.th",
+   "url": "https://www.home.co.th/"
+  },
+  {
+   "name": "TeedinThailand",
+   "host": "teedinthailand.com",
+   "url": "https://www.teedinthailand.com/"
+  },
+  {
+   "name": "Tooktee",
+   "host": "tooktee.com",
+   "url": "https://www.tooktee.com/"
+  },
+  {
+   "name": "9asset",
+   "host": "9asset.com",
+   "url": "https://www.9asset.com/"
+  },
+  {
+   "name": "BAM",
+   "host": "bam.co.th",
+   "url": "https://www.bam.co.th/"
+  },
+  {
+   "name": "SAM",
+   "host": "sam.or.th",
+   "url": "https://www.sam.or.th/"
+  }
+ ],
+ "excludedFields": [
+  "titles and text of the offers",
+  "addresses and landmarks",
+  "telephone numbers",
+  "names of sellers and agents",
+  "photographs",
+  "the project's 0.8 multiplier of the asking price (an assumption, not a value)"
+ ],
+ "limits": [
+  "The offers come from the sites the research team could read, not from the whole market: a district without an offer here was not found to be empty.",
+  "An offer is what its page said on the day it was listed; nobody confirmed with the seller that the plot is still for sale. Every page of 10Property and Prakard Teedin was opened on 1 January 2027; of 100 pages sampled on 31 December 2026 from Teedin108 and Thaihometown all were showing; the site of Urban did not answer that day.",
+  "The offers stand in the land sections of their sites. Some plots may hold a building whose price the offer does not give apart.",
+  "The price a square wah is what an offer asks divided by the size it states, not a sale price and not a valuation. Small plots ask far more a square wah than large ones, so places are compared within one size band.",
+  "Distances to roads and stations are straight lines from the seller's pin. They do not say the plot fronts the road, or that it has a way in.",
+  "The page does not know the deed, the zoning, encumbrances or flooding of a plot: the checklist says where to look."
+ ]
+}

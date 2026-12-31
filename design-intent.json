@@ -1,0 +1,56 @@
+{
+ "artifact": "CityMETER Land for Sale — 3D map of the asking price per square wah of land listings in Thailand: price tags by province, district and listing, compared within one band of plot size, each plot with the day it was listed, a dashed circle of its stated size, the nearest main road and station, and a button to the listing’s own page",
+ "productVersion": "0.1.0",
+ "updatedOn": "2027-01-01",
+ "ldsVersion": "0.9.7",
+ "release": "v0.9.7-owner.1",
+ "revision": "standalone-0.9.7-r1",
+ "colorSetId": "color-srgb-10",
+ "baseDocumentSha256": "d3085cbc0a50195f1cbf0c77b1d77c0d19b84364daf2948eb367348d65432d96",
+ "layoutReference": "https://landometer.com/v3/citymeter",
+ "builtFrom": "CityMETER · Shophouse for Sale (montri-th/shophousesale, release 0.3.3) with the demo hub’s recipe docs/new-demo/STARTER.md; citymeter-shell 0.14.0",
+ "fontRoles": {
+  "body": "Bai Jamjuree 400/600",
+  "thaiHeadings": "IBM Plex Sans Thai Looped 700",
+  "latinHeadings": "Arvo 700",
+  "dataAndMetrics": "JetBrains Mono 400; tabular numerals",
+  "navigation": "Material Symbols Rounded approved nav-7 subset; FILL 0 / wght 300 / GRAD 0 / opsz 24",
+  "pictograms": "Material Symbols Rounded pictogram subset of the family, unchanged bytes: price = ราคาที่ขอ, area, province, segment, rank, date, distance, dataset, ai, maps; the glyphs of other demos stay in the file unused; no star glyph"
+ },
+ "colors": {
+  "applied": "assets/theme.css — foundation pairs, semantic states, map roles, dataState (noData, zero), categorical series 1–10 (landometer-series-10-v8 soft fill + ink), count classes, basemap-only tokens; the sibling’s bytes",
+  "analytical": "js/scales.js — price (default) for the asking price per square wah and an area's median, count for listings; exact 41-sample LUTs; identical HEX on both themes. Price: one fixed ramp for the whole file (rank of every counted price → sample; a value between two prices takes a sample between theirs), so one price has one colour on areas, marks, tags, lists and the chart; ticks at the lowest, the median and the highest price; direction in neutral words (ต่ำ · สูง). Areas: measured from one price up, dashed outline below 5 listings, solid from there (drawn just inside the area in the ink that reads on its colour); no_data hatch for listings without a price per unit; out_of_scope bare where the dataset holds no listing",
+  "categorical": "js/cues.js — how long ago it was listed → shape and series (within 12 months 2 square, 1–2 years 1 circle, over 2 years 9 dash); on the price measure the shape stays and the colour is the price; no star",
+  "unverifiedPosition": "an approximate point (from a map search link) is the same cue as an open outline and gets no circle of its size: a shape, never another colour, never an opacity on a data colour",
+  "status": "no status pills",
+  "parity": "scripts/check-lds-parity.mjs against the LDS base file (count and price; theme tokens; cue order)",
+  "notDistributed": "full LDS library, the Location Intelligence Profile, other analytical families",
+  "building": "buildings are context only, in the greys of the family’s scene"
+ },
+ "firstScreen": "the country with a price tag on each province (name · price · จาก N); the finding: the median asking price per square wah, the values the middle half lies between, from how many listings in how many provinces, small plots against large ones, the lowest and the highest province; then price by plot size, how asking prices changed for like plots, provinces and districts, how long ago listings were posted, what to check before a deposit, and the source sites",
+ "countingUnit": "measure switch: the asking price per square wah (THB, default; a median from one listing up, always with its n) or listings (ประกาศ; one plot offered, never a vacant plot); a listing outside the plausible range is shown and is in no median",
+ "comparison": "size for size: every listing against the median of its own band of plot size in the province or the country, the middle of those ratios with a 90 % range, labelled “ข้ออนุมาน / Inference”; “cannot be told” when the range includes no difference (js/price-compare.js)",
+ "focusAndQuiet": {
+  "implementation": "app.js: no focus on the price measure (every area comparable), focus modes on the count measure; an open district shows its marks and price tags without a fill under them; an open plot: camera of the family “ground”, the dashed circle, solid buildings round it, the rest of the town pale (js/plots.js, js/massing.js)",
+  "marks": "marks and their key from zoom 7 (a province); over the whole country the colours of the provinces speak alone; circles from zoom 12"
+ },
+ "geometryAndMetricContract": "one row per symbol; the point is the seller’s, checked only to lie in the named district; hollow = approximate; the dashed circle has the stated area and is no boundary; a listing is tied to no building; listings are totals, prices are medians with n; outlines per province on demand",
+ "accessibility": [
+  "native form labels and disclosure",
+  "visible focus on every control including pins, area labels and chart marks",
+  "roving tablist for the chart views",
+  "reduced motion respected",
+  "table equivalent for every map view",
+  "status and position said in words, never by colour alone",
+  "keyboard pin tour (arrow keys) at detail zoom, excluding quiet context dots; price tags are buttons; one tab stop per row of the strip plot, arrow keys between its dots",
+  "text never below 12 px"
+ ],
+ "validation": {
+  "status": "release verification recorded in handoff/VERIFICATION.md",
+  "renderedHarness": "Playwright + MapLibre 5.6.2 from the npm package; the basemap host stubbed in the build container (no roads, no OpenStreetMap buildings there), CityMETER Building V4 tiles real; 1440×900 and 393×740, light and dark, Thai and English"
+ },
+ "copy": "ราคาที่ขอ / บาท/ตร.ว. / ค่ากลาง จาก N ประกาศ / ลงประกาศ / ขนาดแปลง ไร่-งาน-ตารางวา / ถนนและสถานีใกล้หมุด / ก่อนวางมัดจำ; units on every number; one provenance line per panel view",
+ "analyticalFamilies": "base LDS families only: price (asking price per square wah) and count (listings); no Location Intelligence Profile scale is used",
+ "sceneFamily": "ground",
+ "sceneFamilyReason": "what opens is a piece of ground: the question is how large it is and what stands round it, so it is seen from above with its size drawn as a circle"
+}

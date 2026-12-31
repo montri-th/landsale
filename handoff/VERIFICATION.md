@@ -1,0 +1,9 @@
+# Verification — CityMETER · Land for Sale
+
+What was checked, on which day, and what was not. Newest first.
+
+## 0.1.0 · 2027-01-01 · before the first release
+
+- Data: 5,578 rows of the research sheet read against their SHA-256; every price per square wah recomputed; every point looked for in the outline of the district its listing names. Every page of 10Property and Prakard Teedin was opened on 1 January 2027 (245 said they had expired, 6 were gone, 1 asked another price: left out); 100 pages of Teedin108 and Thaihometown were sampled on 31 December 2026 and all still showed. Not checked: the pages of Urban (the site answered with an error that day) and the rest of Teedin108 and Thaihometown.
+- Code: `npm test` (all pass), the family's `check-new-demo.mjs` (all 19 checks), no name used before it is defined (ESLint).
+- Screen: Thai and English, 1288 and 393 px, light and dark, on a local copy of the basemap for Chon Buri and Bangkok: the country, a province, a district, three plots, the table and the chart. Not checked: the page on its public address (it does not exist yet).

@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "1.4.0",
+  "documentType": "product-brief",
+  "productId": "citymeter-land-sale",
+  "productVersion": "0.1.0",
+  "updatedOn": "2027-01-01",
+  "language": "th-TH",
+  "languages": [
+    "th",
+    "en"
+  ],
+  "productName": "CityMETER · Land for Sale",
+  "repository": "https://github.com/montri-th/landsale",
+  "liveUrl": "https://montri-th.github.io/landsale/",
+  "citymeterPagesUrl": "https://citymeter.pages.dev/landsale/",
+  "releaseTag": "20270101-r1",
+  "delivery": {
+    "cacheTag": "?v=20270101-r1"
+  },
+  "shell": {
+    "name": "citymeter-shell",
+    "version": "0.14.0"
+  },
+  "registry": {
+    "datasetId": "research.TH.land_for_sale",
+    "datasetGroup": "Land",
+    "productDatasetId": null
+  },
+  "productStatement": "PRODUCT_STATEMENT.md",
+  "job": "ที่ดินประกาศขายแต่ละอำเภอ ขอราคาเท่าไรต่อตารางวา และแปลงขนาดใกล้กันที่อื่นขอเท่าไร — What do land listings ask per square wah, and what do plots of a similar size ask elsewhere?",
+  "measures": {
+    "default": "price",
+    "price": {
+      "unit": "THB per square wah (4 sq m)",
+      "rule": "ask_thb ÷ area_sqwah: the price an offer asks, baht a square wah (4 sq m) — not a sale price and not a valuation",
+      "area": "median from 1 listing up with its n; dashed outline below 5",
+      "scale": "LDS price, 41 samples"
+    },
+    "count": {
+      "unit": "listings",
+      "scale": "LDS count"
+    }
+  },
+  "comparison": {
+    "module": "js/price-compare.js",
+    "rule": "within one band of plot size; the middle ratio with a 90 % range; an inference, labelled so",
+    "sayFrom": 5
+  },
+  "change": {
+    "file": "data/history.json",
+    "method": "log(price per sq wah) on district, a curve of log(size) and the half-year listed; offers listed since 2025-01-01; range = 95 of 100 of 2000 resamplings of the districts; given from 300 offers in 5 districts",
+    "caution": "offers of an earlier half-year are those still showing when read: their medians are not a history of prices"
+  },
+  "scene": {
+    "family": "ground",
+    "module": "js/plots.js",
+    "circle": "the area the listing states, drawn round the seller’s point; none for an approximate point"
+  },
+  "firstScreen": {
+    "fixtures": {
+      "median": 8357,
+      "q1": 2713,
+      "q3": 21368,
+      "priced": 5245,
+      "offers": 5249,
+      "provinces": 76,
+      "districts": 628,
+      "highest": [
+        "BKK",
+        49000,
+        631
+      ],
+      "lowest": [
+        "PYO",
+        600,
+        38
+      ]
+    }
+  },
+  "data": {
+    "asOf": "2026-12-30",
+    "dates": [
+      "2023-01-03",
+      "2026-12-28"
+    ],
+    "show": {
+      "th": "หน้านี้แสดงทุกแปลงที่ประกาศบอกครบสามอย่าง คือ ราคา ขนาด และจุดบนแผนที่ จากเว็บที่เปิดอ่านเงื่อนไขแล้วไม่พบข้อห้ามใช้ข้อมูล · ประกาศซ้ำของแปลงเดียวกันอยู่ใต้ประกาศหลักและไม่นับซ้ำ · ประกาศที่หน้าต้นทางถูกลบหรือบอกว่าหมดอายุไม่แสดงและไม่นับ",
+      "en": "The page shows every plot whose offer gives a price, a size and a map point, from sites whose terms were read and hold no ban on using listing data. A second offer of the same plot stands under the first and is never counted twice. An offer whose page is gone or says it has expired is neither shown nor counted."
+    },
+    "rights": {
+      "th": "แสดงเฉพาะประกาศจากเว็บที่เปิดอ่านเงื่อนไขแล้วไม่พบข้อห้ามใช้ข้อมูลประกาศ ยังไม่มีเว็บใดให้อนุญาตเป็นลายลักษณ์อักษร · ทุกประกาศบอกชื่อเว็บและมีทางกลับไปหน้าต้นทาง · เว็บที่กำหนดให้ขออนุญาตก่อนหรือห้ามรวบรวมข้อมูล หน้านี้ไม่ใช้ประกาศของเขาเลย มีแค่ลิงก์ไปเว็บ",
+      "en": "Only offers from sites whose terms were read and hold no ban on using listing data are shown; no site has given written permission. Every offer names its site and leads back to the source. Offers from sites that require permission first, or forbid collecting, are not used at all: the page only links to those sites.",
+      "readOn": "2026-12-30"
+    },
+    "refer": [
+      {
+        "name": "FazWaz",
+        "host": "fazwaz.co.th",
+        "url": "https://www.fazwaz.co.th/"
+      },
+      {
+        "name": "DotProperty",
+        "host": "dotproperty.co.th",
+        "url": "https://www.dotproperty.co.th/"
+      },
+      {
+        "name": "Hipflat",
+        "host": "hipflat.co.th",
+        "url": "https://www.hipflat.co.th/"
+      },
+      {
+        "name": "PropertyHub",
+        "host": "propertyhub.in.th",
+        "url": "https://propertyhub.in.th/"
+      },
+      {
+        "name": "LivingInsider",
+        "host": "livinginsider.com",
+        "url": "https://www.livinginsider.com/"
+      },
+      {
+        "name": "DDproperty",
+        "host": "ddproperty.com",
+        "url": "https://www.ddproperty.com/"
+      },
+      {
+        "name": "Kaidee",
+        "host": "kaidee.com",
+        "url": "https://www.kaidee.com/"
+      },
+      {
+        "name": "Baania",
+        "host": "baania.com",
+        "url": "https://www.baania.com/"
+      },
+      {
+        "name": "NaYoo",
+        "host": "nayoo.co",
+        "url": "https://nayoo.co/"
+      },
+      {
+        "name": "9teedin",
+        "host": "9teedin.com",
+        "url": "https://www.9teedin.com/"
+      },
+      {
+        "name": "ตลาดนัดบ้านมือสอง",
+        "host": "taladnudbaan.com",
+        "url": "https://www.taladnudbaan.com/",
+        "nameEn": "Taladnudbaan"
+      },
+      {
+        "name": "Home.co.th",
+        "host": "home.co.th",
+        "url": "https://www.home.co.th/"
+      },
+      {
+        "name": "TeedinThailand",
+        "host": "teedinthailand.com",
+        "url": "https://www.teedinthailand.com/"
+      },
+      {
+        "name": "Tooktee",
+        "host": "tooktee.com",
+        "url": "https://www.tooktee.com/"
+      },
+      {
+        "name": "9asset",
+        "host": "9asset.com",
+        "url": "https://www.9asset.com/"
+      },
+      {
+        "name": "BAM",
+        "host": "bam.co.th",
+        "url": "https://www.bam.co.th/"
+      },
+      {
+        "name": "SAM",
+        "host": "sam.or.th",
+        "url": "https://www.sam.or.th/"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Teedin108",
+        "url": "https://www.teedin108.com/",
+        "offers": 4413
+      },
+      {
+        "name": "Thaihometown",
+        "url": "https://www.thaihometown.com/",
+        "offers": 356
+      },
+      {
+        "name": "Urban",
+        "url": "https://www.urban.in.th/",
+        "offers": 334
+      },
+      {
+        "name": "ประกาศที่ดิน",
+        "url": "https://prakardteedin.com/",
+        "offers": 84
+      },
+      {
+        "name": "CMPrice",
+        "url": "https://www.cmprice.com/",
+        "offers": 12
+      },
+      {
+        "name": "10Property",
+        "url": "https://www.10property.com/",
+        "offers": 49
+      },
+      {
+        "name": "B4U",
+        "url": "",
+        "offers": 1
+      }
+    ],
+    "left": [
+      {
+        "id": "OOP",
+        "name": "OnlineOops",
+        "nameEn": "OnlineOops",
+        "rows": 76,
+        "th": "robots.txt ของเว็บขอให้โปรแกรมทั่วไปไม่เข้า",
+        "en": "the site's robots.txt asks general programs to stay out"
+      },
+      {
+        "id": "expired",
+        "name": "ประกาศหมดอายุ",
+        "nameEn": "Expired listings",
+        "rows": 245,
+        "th": "หน้าประกาศบอกว่าหมดอายุแล้ว",
+        "en": "the page says the offer has expired"
+      },
+      {
+        "id": "removed",
+        "name": "ประกาศถูกลบ",
+        "nameEn": "Removed listings",
+        "rows": 6,
+        "th": "หน้าประกาศบอกว่าไม่พบรายการ",
+        "en": "the page says there is no such offer"
+      },
+      {
+        "id": "changed",
+        "name": "ราคาเปลี่ยนแล้ว",
+        "nameEn": "Listings with another price",
+        "rows": 1,
+        "th": "หน้าประกาศขอราคาอื่นจากที่ทะเบียนเก็บ",
+        "en": "the page asks another price than the register holds"
+      },
+      {
+        "id": "building",
+        "name": "ขายบ้าน ไม่ใช่ที่ดิน",
+        "nameEn": "Houses, not land",
+        "rows": 1,
+        "th": "ที่อยู่ของหน้าบอกว่าเป็นบ้านเดี่ยว",
+        "en": "the address of the page says it is a house"
+      }
+    ],
+    "limits": [
+      "The offers come from the sites the research team could read, not from the whole market: a district without an offer here was not found to be empty.",
+      "An offer is what its page said on the day it was listed; nobody confirmed with the seller that the plot is still for sale. Every page of 10Property and Prakard Teedin was opened on 1 January 2027; of 100 pages sampled on 31 December 2026 from Teedin108 and Thaihometown all were showing; the site of Urban did not answer that day.",
+      "The offers stand in the land sections of their sites. Some plots may hold a building whose price the offer does not give apart.",
+      "The price a square wah is what an offer asks divided by the size it states, not a sale price and not a valuation. Small plots ask far more a square wah than large ones, so places are compared within one size band.",
+      "Distances to roads and stations are straight lines from the seller's pin. They do not say the plot fronts the road, or that it has a way in.",
+      "The page does not know the deed, the zoning, encumbrances or flooding of a plot: the checklist says where to look."
+    ],
+    "excluded": [
+      "titles and text of the offers",
+      "addresses and landmarks",
+      "telephone numbers",
+      "names of sellers and agents",
+      "photographs",
+      "the project's 0.8 multiplier of the asking price (an assumption, not a value)"
+    ],
+    "counts": {
+      "sheetRows": 5578,
+      "left": {
+        "expired": 245,
+        "OOP": 76,
+        "removed": 6,
+        "building": 1,
+        "changed": 1
+      },
+      "rows": 5249,
+      "duplicates": 0,
+      "offers": 5249,
+      "priced": 5245,
+      "odd": 4,
+      "provinces": 76,
+      "districts": 628,
+      "ages": {
+        "y1": 2361,
+        "y2": 1785,
+        "y3": 1103
+      },
+      "bands": {
+        "s1": {
+          "n": 768,
+          "median": 20000
+        },
+        "s2": {
+          "n": 1353,
+          "median": 12500
+        },
+        "s3": {
+          "n": 1377,
+          "median": 7410
+        },
+        "s4": {
+          "n": 1303,
+          "median": 3000
+        },
+        "s5": {
+          "n": 444,
+          "median": 3000
+        }
+      },
+      "pins": {
+        "seller_map": 2521,
+        "seller_shortlink": 1506,
+        "explicit_gps": 831,
+        "map_query": 391
+      },
+      "median": 8357,
+      "pagesOpened": 816,
+      "pagesShowing": 230
+    },
+    "files": {
+      "data/listings.json": "022aa1b5f7af647d132499cd5d52ddd7630d4eb14b80f82d18b07e4c0876cf8b",
+      "data/history.json": "66fccbe02707bc5e2e78601043a76a45f64cff7329499f8ffd2ccad4102b604d",
+      "data/official.json": "bebb74aa0c8371a6eac9ac4687153da7d6d097a0c36834b8f529c88fe0d22a1c",
+      "data/checklist.json": "185e2dc275bb48ee83f2a86ba415c663d5eef7644787517b0439be18d928106c",
+      "data/area-index.json": "42e1f18cee0cfa75b533ff23e133b52328c3cb5cbb0adebdb93ef87c92f2cd0a",
+      "data/provinces.geojson": "1d59565d2d6cac66da4afd326f8b723abf6145f5754bfda9996c54bbbeec8b13",
+      "data/build-report.json": "2ee238365f81f096720f89fa66b8b94c34cd73abf0262c1e0f080cb4561f68df"
+    }
+  },
+  "areaContext": {
+    "measure": "population",
+    "path": "../administrativearea/data/",
+    "note": "context for the area, never a number of buyers"
+  },
+  "openWork": [
+    "re-open the listing pages every data round, the oldest first",
+    "zoning colours and the parcel map as context, when a source allows it"
+  ]
+}
