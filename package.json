@@ -1,6 +1,6 @@
 {
   "name": "citymeter-land-sale",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "CityMETER · Land for Sale — 3D map of the asking price per square wah of land listings in Thailand, by province, district and plot, compared within one band of plot size, with the day every listing was posted and a way back to its source site; never a market price, a valuation or a number of vacant plots",
