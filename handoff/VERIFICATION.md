@@ -1,5 +1,7 @@
 # Verification — CityMETER · Land for Sale
 
+**Release 0.1.1 (2027-01-01, cache tag `20270101-r4`):** citymeter-shell 0.15.0. A map that cannot start says why in plain words, a part of the page whose files a site does not hold leaves itself out, the market section says where a register does not reach, and a new block in it lists what opens, grows or closes near the place, each row with its year and the page it was read from. Otherwise this page looks and works as before. This demo's own tests pass.
+
 What was checked, on which day, and what was not. Newest first.
 
 ## 0.1.0 · 2027-01-01 · before the first release
