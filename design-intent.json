@@ -1,6 +1,6 @@
 {
  "artifact": "CityMETER Land for Sale — 3D map of the asking price per square wah of land listings in Thailand: price tags by province, district and listing, compared within one band of plot size, each plot with the day it was listed, a dashed circle of its stated size, the nearest main road and station, and a button to the listing’s own page",
- "productVersion": "0.1.1",
+ "productVersion": "0.1.2",
  "updatedOn": "2027-01-01",
  "ldsVersion": "0.9.7",
  "release": "v0.9.7-owner.1",
@@ -8,7 +8,7 @@
  "colorSetId": "color-srgb-10",
  "baseDocumentSha256": "d3085cbc0a50195f1cbf0c77b1d77c0d19b84364daf2948eb367348d65432d96",
  "layoutReference": "https://landometer.com/v3/citymeter",
- "builtFrom": "CityMETER · Shophouse for Sale (montri-th/shophousesale, release 0.3.3) with the demo hub’s recipe docs/new-demo/STARTER.md; citymeter-shell 0.15.0",
+ "builtFrom": "CityMETER · Shophouse for Sale (montri-th/shophousesale, release 0.3.3) with the demo hub’s recipe docs/new-demo/STARTER.md; citymeter-shell 0.16.0",
  "fontRoles": {
   "body": "Bai Jamjuree 400/600",
   "thaiHeadings": "IBM Plex Sans Thai Looped 700",

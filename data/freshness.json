@@ -1,68 +1,11 @@
 {
  "schema": "citymeter-freshness/1",
  "demo": "landsale",
- "builtOn": "2026-12-30",
+ "builtOn": "2027-01-01",
  "sources": [
-  {
-   "id": "listings",
-   "th": "ประกาศขายที่ดิน · เว็บประกาศที่ทีมวิจัย CityMETER เก็บ",
-   "en": "Land listings · listing sites, collected by the CityMETER research team",
-   "cycle": "round",
-   "newest": "2026-12-28",
-   "readOn": "2026-12-30",
-   "lateAfterDays": 365,
-   "lane": "B",
-   "uses": [
-    "count",
-    "map",
-    "answer",
-    "ranking"
-   ],
-   "from": {
-    "newest": "data/listings.json meta.dates",
-    "readOn": "data/listings.json meta.asOf",
-    "cycle": "DATA_METHOD.md"
-   }
-  },
-  {
-   "id": "reic-land-index",
-   "th": "ดัชนีราคาที่ดินเปล่า กรุงเทพฯ และปริมณฑล · ศูนย์ข้อมูลอสังหาริมทรัพย์",
-   "en": "Vacant-land price index, Bangkok and vicinities · Real Estate Information Center",
-   "cycle": "quarterly",
-   "newest": "2026-09-30",
-   "readOn": "2026-12-31",
-   "lateAfterDays": 200,
-   "lane": "B",
-   "uses": [
-    "context"
-   ],
-   "from": {
-    "newest": "data/official.json index.rows",
-    "cycle": "a release every quarter, about a month after it ends",
-    "readOn": "the checklist round of the research sheet"
-   }
-  },
-  {
-   "id": "civil-register",
-   "th": "คนในทะเบียนราษฎรรายเดือน · กรมการปกครอง",
-   "en": "Registered population by month · Department of Provincial Administration",
-   "cycle": "monthly",
-   "newest": null,
-   "readOn": null,
-   "lateAfterDays": 75,
-   "lane": "A",
-   "uses": [
-    "population"
-   ],
-   "of": {
-    "demo": "administrativearea",
-    "source": "civil-register"
-   }
-  }
+  {"id": "listings", "th": "ประกาศขายที่ดิน · เว็บประกาศที่ทีมวิจัย CityMETER เก็บ", "en": "Land listings · listing sites, collected by the CityMETER research team", "cycle": "round", "newest": "2026-12-28", "readOn": "2026-12-30", "lateAfterDays": 365, "lane": "B", "uses": ["count", "map", "answer", "ranking"], "from": {"newest": "data/listings.json#meta.dates[-1]", "readOn": "data/listings.json#meta.asOf", "cycle": "DATA_METHOD.md: “ไฟล์ส่งออกของชีตวิจัย”"}, "files": ["data/history.json"]},
+  {"id": "reic-land-index", "th": "ดัชนีราคาที่ดินเปล่า กรุงเทพฯ และปริมณฑล · ศูนย์ข้อมูลอสังหาริมทรัพย์", "en": "Vacant-land price index, Bangkok and vicinities · Real Estate Information Center", "cycle": "quarterly", "newest": "2026-10-26", "readOn": null, "lateAfterDays": 200, "lane": "C", "uses": ["context"], "from": {"newest": "data/official.json#index.rows[-1][3]", "cycle": "DATA_METHOD.md: “ไตรมาส 3/2569”"}},
+  {"id": "civil-register", "th": "คนในทะเบียนราษฎรรายเดือน · กรมการปกครอง", "en": "Registered population by month · Department of Provincial Administration", "cycle": "monthly", "newest": null, "readOn": null, "lateAfterDays": 75, "lane": "A", "uses": ["population"], "of": {"demo": "administrativearea", "source": "civil-register"}}
  ],
- "noFigures": {
-  "data/area-index.json": "outlines and names of areas and lines",
-  "data/provinces.geojson": "outlines and names of areas and lines",
-  "data/checklist.json": "what to check before a deposit, with the offices’ pages"
- }
+ "noFigures": {"data/area-index.json": "outlines and names of areas and lines", "data/checklist.json": "what to check before buying, in the words of the agencies it links to", "data/provinces.geojson": "outlines and names of areas and lines"}
 }
