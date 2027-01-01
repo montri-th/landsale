@@ -51,3 +51,5 @@ This repository is the “listings by district” kind of the CityMETER demo fam
 - `npm test`, then `node <hub>/scripts/check-new-demo.mjs . --family <another demo>`.
 - A merge into `main` publishes: it needs the owner's approval each time.
 - The page and the documents it opens have no link to GitHub (`tests/no-github-link.test.js`).
+
+- Since release 0.1.1 (2027-01-01): citymeter-shell 0.15.0. `mapTrouble` in `js/shell/maplibre-guard.js` turns the error of a map that cannot start into a sentence a reader understands (no WebGL, no memory, no file); `js/shell/market.js` takes its section and its strip away where the site holds no market files (a 404), instead of waiting for them, and says where the register of a kind does not reach (`beyond`), round a point as well: a few known places there are never read as few places; `js/shell/coming.js` is the new block “What opens, grows or closes”: it reads Administrative Area's `data/market/coming.json` (`citymeter-coming/1`) for the open area or within 5 km of the open point, keeps being built, announced, put off and past its date apart, and adds nothing up into a score or a forecast.
